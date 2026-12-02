@@ -353,6 +353,7 @@ Recommends:
  joomscan,
  jsql-injection,
  nikto,
+ nuclei,
  padbuster,
  parsero,
  rocket [amd64 arm64],
